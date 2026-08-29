@@ -1,0 +1,105 @@
+:root {
+    --background: #f8f6f1;
+    --primary: #52796f;
+    --primary-dark: #354f52;
+    --secondary: #e9e2d0;
+    --accent: #84a98c;
+    --text: #2f3a32;
+    --white: #ffffff;
+    --section-bg: #f1ede3;
+
+
+}
+
+body {
+    margin: 0;
+    font-family: arial, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+}
+
+.login-page,
+.signup-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-card,
+.signup-card {
+    width: 90%;
+    max-width: 400px;
+    background-color: var(--white);
+    padding: 40px;
+    border-radius: 16px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.logo {
+    color: var(--primary-dark);
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+
+.login-card form,
+.signup-card form {
+    display: flex;
+    flex-direction: column;
+}
+
+.login-card label,
+.signup-card label {
+    margin-bottom: 6px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.login-card input,
+.signup-card input {
+    margin-bottom: 18px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.login-card button,
+.signup-card button {
+    background-color: var(--primary);
+    color: var(--white);
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.login-card>p:first-of-type,
+.signup-card>p:first-of-type {
+    margin-bottom: 20px;
+}
+
+.login-card button:hover,
+.signup-card button:hover {
+    background-color: var(--primary-dark);
+}
+
+.login-card a,
+.signup-card a {
+    color: var(--primary);
+}
+
+.login-card a:hover,
+.signup-card a:hover {
+    color: var(--primary-dark)
+}
+
+.login-card input:focus,
+.signup-card input:focus {
+    outline: none;
+    border-color: var(--primary);
+}
